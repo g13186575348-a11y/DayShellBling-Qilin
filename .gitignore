@@ -1,0 +1,11 @@
+# build artifacts / local state
+*.apk
+*.exe
+*.zip
+*.keystore
+classes/
+dex/
+compiled/
+testclasses/
+__pycache__/
+.DS_Store
